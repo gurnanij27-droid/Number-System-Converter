@@ -1,0 +1,31 @@
+Number System Converter
+1. Decimal To Binary
+2. Decimal To Octal
+3. Decimal To HexaDecimal
+4. Binary To Decimal
+5. Binary To Octal
+6. Binary To HexaDecimal
+7. Octal To Decimal
+8. Octal To Binary
+9. Octal To HexaDecimal
+A. HexaDecimal To Decimal
+B. HexaDecimal To Binary
+C. HexaDecimal To Octal
+E. Exit
+Enter Your Choice..
+-------------------- screen cleared --------------------
+
+Decimal To Binary
+
+Enter a Decimal Number -- 45
+
+
+Binary of a Decimal Number 45 is -- 101101
+
+
+Press 1 for Continue.. Press 2 for Main Menu Press 3 for Exit
+
+
+Thanks for Using My App..
+
+Use Again......
